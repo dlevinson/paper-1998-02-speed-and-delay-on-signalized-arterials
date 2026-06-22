@@ -1,5 +1,9 @@
 # Speed and Delay on Signalized Arterials
 
+## Contribution
+
+This paper develops an empirical model of running speed and delay on signalized arterials that separates the effects of same-direction flow from intersection approach delay caused by cross traffic. Montgomery County evidence quantifies the roles of traffic volume, link length, lanes, and intersections, providing a stronger basis for roadway and signal investment decisions.
+
 ## Bibliographic Information
 
 - Row ID: `paper-1998-02`
